@@ -124,7 +124,7 @@ components/
  # To do after cloning template (TLDR fast path)
  - Create a Supabase project, disable email signup verification, get keys, and run the SQL schema. 
  - Create a Stripe project, send events to webhooks, get keys.
- - Supabase go keys in .env.local
- - Stripe go keys in .env.local
+ - Supabase keys in .env.local
+ - Stripe keys in .env.local
    - Data should flow via webhooks
       - Add products after the webhooks are connected. If you create products first, they won't push through to the app. 
