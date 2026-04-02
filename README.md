@@ -121,7 +121,7 @@ components/
 
 ## Additional Notes
 
- # To do after cloning template
+ # To do after cloning template (TLDR fast path)
  - Create a Supabase project, disable email signup verification, get keys, and run the SQL schema. 
  - Create a Stripe project, send events to webhooks, get keys.
  - Supabase go keys in .env.local
